@@ -53,12 +53,11 @@
     width: 100%;
     height: 550px;
     padding: 60px 20px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(https://sheleadsafrica.org/wp-content/uploads/2023/12/SLA-30-04-16-23.jpg);
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-        url(https://sheleadsafrica.org/wp-content/uploads/2023/12/SLA-30-04-16-23.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -188,6 +187,226 @@
     margin-top: 0;
 }
 
+
+.grid-container1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 25px;
+    row-gap: 5px;
+    
+
+}
+
+.grid-container11 {
+    margin-left: 160px;
+}
+
+.grid-container11 button {
+    background-color: #0086DB;
+    color: #0074f0;
+    font-size: 16px;
+    font-weight: 700;
+    border: 1px solid #0086DB;
+    padding: 2px 3px;
+}
+
+.grid-container11 button:hover {
+    color: white;
+    cursor: pointer;
+}
+
+
+.grid-container2 {
+    margin-right: 190px;
+}
+
+.headers {
+    margin-top: 100px;
+    margin-left: 160px;
+}
+
+.headers1 {
+    font-size: 14px;
+    font-weight: 500px;
+}
+.headers1 button {
+    padding: 2px 20px;
+    border-radius: 35px;
+    background-color: #C0E7FF;
+    color: #0087DC;
+    border: 1px solid #0087DC;
+    font-size: 16px;
+    font-weight: 500px;
+}
+
+.headers2 {
+    font-size: 32px;
+    font-weight: 700px;
+    display: flex;
+}
+
+.headers span button {
+    padding: 10px 30px;
+    font-size: 14px;
+    color: white;
+    background-color: #0087DC;
+    margin-left: 420px;
+    margin-bottom: 90px;
+    border-radius: 35px;
+}
+
+
+.headers span button:hover {
+    cursor: pointer;
+    background-color: white;
+    color: #0087DC;
+}
+
+.card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2px;
+    margin-left: 60px;
+    margin-bottom: 50px;
+}
+
+.card1 {
+    background-color: #0087DC;
+    margin-left: 60px;
+    height: 200px;
+    border-radius: 20px;
+    padding: 0px 22px;
+    color: white;
+
+}
+
+
+.card h2 {
+    margin-left: 20px;
+}
+
+.card1 img {
+    width: 40px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+
+.card2 {
+    background-color: #EEEEEE;
+    margin-left: 60px;
+    height: 200px;
+    border-radius: 20px;
+    padding: 0px 22px;
+    color: black;
+
+}
+
+
+.card2 h2 {
+    margin-left: 20px;
+}
+
+.card2 img {
+    width: 40px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+
+.card3 {
+    background-color: #EEEEEE;
+    margin-left: 60px;
+    height: 200px;
+    border-radius: 20px;
+    padding: 0px 22px;
+    color: black;
+
+}
+
+
+.card3 h2 {
+    margin-left: 20px;
+}
+
+.card3 img {
+    width: 40px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+.grid-template {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    align-items: center;
+    justify-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    margin: 0 120px;
+    background-color: #EEEEEE;
+}
+
+.grid-template > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+}
+
+.grid-template img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 @media (max-width: 1200px) {
     .navbar {
         padding: 30px 25px;
@@ -215,6 +434,36 @@
     .grid3,
     .grid4 {
         margin-left: 15px;
+    }
+
+    .grid-container1 {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .grid-container11,
+    .grid-container2 {
+        margin: 0 auto;
+    }
+
+    .headers {
+        margin-left: 20px;
+    }
+
+    .card {
+        grid-template-columns: 1fr 1fr;
+        margin-left: 0;
+    }
+
+    .card1,
+    .card2,
+    .card3 {
+        margin-left: 0;
+    }
+
+    .grid-template {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        padding: 20px 10px;
     }
 }
 
@@ -278,6 +527,33 @@
     .grid4 span {
         font-size: 48px;
     }
+
+    .card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .grid-template {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        padding: 18px 10px;
+    }
+
+    .grid-template img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .headers2 {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .headers span button {
+        margin-left: 0;
+        margin-top: 10px;
+        margin-bottom: 0;
+    }
 }
 
 @media (max-width: 480px) {
@@ -302,13 +578,51 @@
     }
 
     .grid-container {
-        padding: 20px 15px;
-        gap: 18px;
+        grid-template-columns: 1fr;
+        padding: 16px 12px;
+        gap: 16px;
+    }
+
+    .grid-template {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 16px 12px;
+    }
+
+    .grid-template img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .btn,
+    .btn2,
+    .button,
+    .headers1 button,
+    .headers span button {
+        width: auto;
+    }
+
+    .body {
+        height: auto;
+        padding: 30px 15px;
     }
 
     .grid2 span,
     .grid3 span,
     .grid4 span {
         font-size: 40px;
+    }
+
+    .btn,
+    .btn2,
+    .button,
+    .headers1 button,
+    .headers span button {
+        width: auto;
+    }
+
+    .body {
+        height: auto;
+        padding: 30px 15px;
     }
 }
